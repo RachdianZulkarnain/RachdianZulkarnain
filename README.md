@@ -1,5 +1,5 @@
 # 🧑🏻‍💻 About Me:
-Hi 👋, welcome to my GitHub page. I'm Rachdian Muhammad Adha Zulkarnain, but you can call me Dian.<br>I'm Fullstack Web Development & Robotics Enthusiast.
+Hi 👋, welcome to my GitHub page. I'm Rachdian Muhammad Adha, but you can call me Dian.<br>I'm Robotics Enthusiast.
 
 
 ## 🌐 Socials:
